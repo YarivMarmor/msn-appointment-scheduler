@@ -15,7 +15,7 @@
 
 ### Original Excel/VBA Version
 
-**[Download Excel/VBA Workbook](https://github.com/YarivMarmor/msn-appointment-scheduler/releases/latest)**
+**[Download Excel/VBA Workbook](https://github.com/YarivMarmor/msn-appointment-scheduler/releases/download/v1.0.1/Appoinment.Scheduler.-.MSN.Tool.xlsm)**
 
 - Original implementation of the MSN algorithm
 - Requires Microsoft Excel for Windows
@@ -27,7 +27,7 @@
 
 The scheduler uses Monte Carlo simulation to construct appointment times under a user-selected quality-of-service target. Parameters include service-time distributions (normal, uniform, empirical), multiple servers, no-show probability, and acceptable waiting time.
 
-> **Release status:** Stable release (v1.0.1). The Python implementation has been compared with the original Excel/VBA version and is available as a standalone Windows application.
+> **Release status:** Stable release (v1.0.2). The Python implementation has been compared with the original Excel/VBA version and is available as a standalone Windows application.
 
 ## Research foundation and citation
 
@@ -43,7 +43,7 @@ The study addresses appointment scheduling with parallel servers, stochastic ser
 
 **Python edition:** When a Windows build has been published, visit the GitHub repository's **Releases** page and download `MSN_Appointment_Scheduler.exe`. It does not require Excel or a Python installation. An unsigned EXE may prompt Windows SmartScreen; verify the source and checksum before choosing to run it. No ready-made EXE is included in this source repository.
 
-**Excel edition:** Download the workbook using the link above (use GitHub's **Download raw file** option). Read **[How to run unsigned Excel macros safely](docs/EXCEL_MACROS.md)** before opening it. Never enable macros for an unfamiliar file.
+**Excel edition:** Download the workbook using the link above. Read **[How to run unsigned Excel macros safely](docs/EXCEL_MACROS.md)** before opening it. Never enable macros for an unfamiliar file.
 
 ## Python developer setup
 
@@ -88,6 +88,6 @@ build_exe.bat                Windows executable build helper
 
 Please open issues for test scenarios, bugs, or feature requests. The repository does **not** yet declare an open-source license; until the owner chooses one, uploading source code publicly does not grant others broad permission to reuse or redistribute it. Add `LICENSE` with the copyright owner's approval before advertising the project as open source.
 
-## Display controls (v1.0.2 preview)
+## Display controls (v1.0.2)
 
-Use **Display size** to select Auto or 75–200%. **Fit** recalculates the scale for the current window. Resize or maximize normally; the scale remains fixed until Fit or a manual selection. Horizontal and vertical viewport scrollbars preserve access on small screens; the results table also scrolls independently. Mouse wheel scrolls the viewport; Shift+wheel scrolls horizontally outside input and table widgets. This update changes presentation only, not the MSN numerical algorithm. The preview build is available to maintainers as a draft release after automated tests; the existing public release remains unchanged pending acceptance testing.
+Use **Display size** to select Auto or 75–200%. **Fit** recalculates the scale for the current window. Resize or maximize normally; the scale remains fixed until Fit or a manual selection. Horizontal and vertical viewport scrollbars preserve access on small screens; the results table also scrolls independently. Mouse wheel scrolls the viewport; Shift+wheel scrolls horizontally outside input and table widgets. This update changes presentation only, not the MSN numerical algorithm. The updated standalone EXE has passed automated tests and owner acceptance testing and is publicly available.
