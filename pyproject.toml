@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "msn-appointment-scheduler"
-version = "0.1.0"
+version = "1.0.2"
 description = "Standalone Python port of the MSN appointment scheduling simulation originally implemented in Excel/VBA."
 readme = "README.md"
 requires-python = ">=3.11"

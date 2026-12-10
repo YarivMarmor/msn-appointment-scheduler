@@ -2,6 +2,11 @@ name: Build Windows EXE
 
 on:
   workflow_dispatch:
+  push:
+    branches: [responsive-ui-v1.0.2]
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -23,3 +28,11 @@ jobs:
           name: MSN_Appointment_Scheduler_windows_unsigned
           path: dist/MSN_Appointment_Scheduler.exe
           if-no-files-found: error
+      - name: Create draft release for acceptance testing
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "ui-preview-$env:GITHUB_RUN_NUMBER-$env:GITHUB_RUN_ATTEMPT"
+          gh release create $tag dist/MSN_Appointment_Scheduler.exe --repo $env:GITHUB_REPOSITORY --target $env:GITHUB_SHA --title "MSN Scheduler v1.0.2 - display preview" --notes "Draft for owner acceptance testing. Unsigned executable. Existing public release is unchanged." --draft
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

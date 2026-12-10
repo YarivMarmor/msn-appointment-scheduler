@@ -87,3 +87,7 @@ build_exe.bat                Windows executable build helper
 ## Contributions, attribution and license
 
 Please open issues for test scenarios, bugs, or feature requests. The repository does **not** yet declare an open-source license; until the owner chooses one, uploading source code publicly does not grant others broad permission to reuse or redistribute it. Add `LICENSE` with the copyright owner's approval before advertising the project as open source.
+
+## Display controls (v1.0.2 preview)
+
+Use **Display size** to select Auto or 75–200%. **Fit** recalculates the scale for the current window. Resize or maximize normally; the scale remains fixed until Fit or a manual selection. Horizontal and vertical viewport scrollbars preserve access on small screens; the results table also scrolls independently. Mouse wheel scrolls the viewport; Shift+wheel scrolls horizontally outside input and table widgets. This update changes presentation only, not the MSN numerical algorithm. The preview build is available to maintainers as a draft release after automated tests; the existing public release remains unchanged pending acceptance testing.
